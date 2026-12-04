@@ -1,77 +1,77 @@
 [
  {
-  "thematique": "Autres",
-  "reutilisations": 1159,
+  "thematique": "Logement et aménagement",
+  "reutilisations": 1189,
   "transport": false
  },
  {
-  "thematique": "Logement et aménagement",
-  "reutilisations": 1063,
+  "thematique": "Autres",
+  "reutilisations": 1160,
   "transport": false
  },
  {
   "thematique": "Transport et mobilité",
-  "reutilisations": 812,
+  "reutilisations": 851,
   "transport": true
  },
  {
   "thematique": "Environnement et énergie",
-  "reutilisations": 755,
+  "reutilisations": 805,
   "transport": false
  },
  {
   "thematique": "Santé",
-  "reutilisations": 733,
-  "transport": false
- },
- {
-  "thematique": "Vie publique",
-  "reutilisations": 669,
+  "reutilisations": 753,
   "transport": false
  },
  {
   "thematique": "Économie et entreprises",
-  "reutilisations": 644,
+  "reutilisations": 719,
+  "transport": false
+ },
+ {
+  "thematique": "Vie publique",
+  "reutilisations": 686,
   "transport": false
  },
  {
   "thematique": "Culture et loisirs",
-  "reutilisations": 441,
+  "reutilisations": 461,
   "transport": false
  },
  {
   "thematique": "Société et démographie",
-  "reutilisations": 408,
+  "reutilisations": 422,
   "transport": false
  },
  {
   "thematique": "Éducation et recherche",
-  "reutilisations": 280,
+  "reutilisations": 301,
   "transport": false
  },
  {
   "thematique": "Outils open data",
-  "reutilisations": 268,
+  "reutilisations": 272,
   "transport": false
  },
  {
   "thematique": "Alimentation et agriculture",
-  "reutilisations": 240,
+  "reutilisations": 258,
   "transport": false
  },
  {
   "thematique": "Travail et formation",
-  "reutilisations": 139,
+  "reutilisations": 146,
   "transport": false
  },
  {
   "thematique": "Droit et justice",
-  "reutilisations": 135,
+  "reutilisations": 140,
   "transport": false
  },
  {
   "thematique": "Sécurité",
-  "reutilisations": 106,
+  "reutilisations": 112,
   "transport": false
  }
 ]

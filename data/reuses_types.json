@@ -1,23 +1,23 @@
 [
  {
   "type": "Application",
-  "reutilisations": 424
+  "reutilisations": 454
  },
  {
   "type": "Visualization",
-  "reutilisations": 272
+  "reutilisations": 277
  },
  {
   "type": "Post",
   "reutilisations": 52
  },
  {
-  "type": "News Article",
-  "reutilisations": 24
+  "type": "API",
+  "reutilisations": 27
  },
  {
-  "type": "API",
-  "reutilisations": 23
+  "type": "News Article",
+  "reutilisations": 24
  },
  {
   "type": "Paper",
